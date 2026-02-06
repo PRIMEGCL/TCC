@@ -1,0 +1,87 @@
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Internacional</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+
+<body>
+
+
+
+<div id="login-screen" class="login-screen">
+  <div class="login-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Escudo_do_Sport_Club_Internacional.svg/2048px-Escudo_do_Sport_Club_Internacional.svg.png" class="login-logo">
+    <h2>Área Administrativa</h2>
+    <input type="password" id="admin-password" placeholder="Digite a senha">
+    <button onclick="login()">Entrar</button>
+    <button onclick="location.href='inicio.html'">Voltar ao Início</button>
+
+    <p id="login-error"></p>
+  </div>
+</div>
+
+<div class="fundo-admin">
+<div id="admin-content" style="display:none;">
+
+  <header class="topo">
+    <div class="header-content">
+      <h1>Área Administrativa</h1>
+
+      <nav>
+        <a href="inicio.html">Início</a>
+        <a href="index.html">Notícias</a>
+        <a href="players.html">Elenco</a>
+        <a href="matches.html">Jogos</a>
+      </nav>
+    </div>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW33weqvExaw514lMiFCbOPwcM-JkgZoizquhbExM5sw&s" alt="Logo do Internacional" class="logo">
+
+    <button class="logout-btn" onclick="logout()">Sair</button>
+
+  </header>
+
+  <main>
+    <h2>Cadastrar Notícia</h2>
+    <form id="news-form">
+      <input type="text" id="news-title" placeholder="Título" required>
+      <input type="text" id="news-summary" placeholder="Resumo" required>
+      <textarea id="news-content" placeholder="Conteúdo" required></textarea>
+      <button type="submit">Salvar Notícia</button>
+    </form>
+
+    <h3>Notícias cadastradas</h3>
+    <div id="news-admin-list"></div>
+
+    <hr>
+
+    <h2>Cadastrar Jogador</h2>
+<form id="player-form">
+  <input type="text" id="player-name" placeholder="Nome" required>
+  <input type="text" id="player-position" placeholder="Posição" required>
+  <input type="number" id="player-number" placeholder="Número" required>
+  <button type="submit">Salvar Jogador</button>
+</form>
+
+<h3>Jogadores cadastrados</h3>
+<div id="players-admin-list"></div>
+
+
+    <hr>
+
+    <h2>Cadastrar Partida</h2>
+    <form id="match-form">
+      <input type="text" id="match-opponent" placeholder="Adversário" required>
+      <input type="text" id="match-competition" placeholder="Competição" required>
+      <input type="date" id="match-date" required>
+      <button type="submit">Salvar Partida</button>
+    </form>
+    <h3>Partidas cadastradas</h3>
+    <div id="matches-admin-list"></div>
+  </main>
+
+</div>
+</div>
+<script src="js/admin.js"></script>
+</body>
